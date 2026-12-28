@@ -47,3 +47,118 @@
 </td>
 </tr>
 </table>
+
+
+<p align="center">─ ⊹ ⊱ ⊰ ⊹ ─</p>
+
+<details>
+  <summary align="center"> 𝐓𝐡𝐞 𝐂𝐨𝐮𝐫𝐭 & 𝐓𝐡𝐞𝐢𝐫 𝐃𝐞𝐯𝐨𝐭𝐢𝐨𝐧𝐬</summary>
+<p align="center">
+    <table>
+  <tr>
+    <th colspan="3"> 𝐓𝐡𝐞 𝐊𝐢𝐧𝐠 </th>
+  </tr>
+  <tr>
+    <th>     </th>
+    <th>     </th>
+    <th>     </th>
+  </tr>
+</table>
+<p align="center">
+    <table>
+  <tr>
+    <th colspan="3"> 𝐓𝐡𝐞 𝐐𝐮𝐞𝐞𝐧 </th>
+  </tr>
+ <tr>
+    <th>   <img src="Untitled42_20261228132439.png">   </th>
+    <th>   <img src="Untitled42_20261228132613.png">   </th>
+    <th>   <img src="Untitled42_20261228132706.png">   </th>
+</table>
+    <table>
+  <tr>
+    <th colspan="3"> 𝐓𝐡𝐞 𝐏𝐫𝐢𝐧𝐜𝐞 </th>
+  </tr>
+ <tr>
+    <th>   <img src="Untitled42_20261228115659.png">   </th>
+    <th>   <img src="Untitled42_20261228115617.png">   </th>
+    <th>   <img src="Untitled42_20261228115440.png">   </th>
+</table>
+    <table>
+  <tr>
+    <th colspan="3"> 𝐓𝐡𝐞 𝐊𝐧𝐢𝐠𝐡𝐭 </th>
+  </tr>
+ <tr>
+    <th>   <img src="Untitled42_20261228131501.png">   </th>
+    <th>   <img src="Untitled42_20261228132246.png">   </th>
+    <th>   <img src="Untitled42_20261228131811.png">   </th>
+</table>
+    <table>
+  <tr>
+    <th colspan="3"> 𝐓𝐡𝐞 𝐏𝐨𝐞𝐭 </th>
+  </tr>
+ <tr>
+    <th>   <img src="Untitled42_20261228115659.png">   </th>
+    <th>   <img src="Untitled42_20261228115617.png">   </th>
+    <th>   <img src="Untitled42_20261228115440.png">   </th>
+</table>
+    <table>
+  <tr>
+    <th colspan="3"> 𝐓𝐡𝐞 𝐃𝐮𝐜𝐡𝐞𝐬𝐬 </th>
+  </tr>
+  <tr>
+    <th>  <img src="">  </th>
+    <th>  <img src="">  </th>
+    <th>  <img src="">  </th>
+  </tr>
+</table>
+    <table>
+  <tr>
+    <th colspan="3"> 𝐓𝐡𝐞 𝐒𝐡𝐞𝐩𝐡𝐞𝐫𝐝 </th>
+  </tr>
+  <tr>
+    <th>  <img src="">  </th>
+    <th>  <img src="">  </th>
+    <th>  <img src="">  </th>
+  </tr>
+</table>
+    <table>
+  <tr>
+    <th colspan="3"> 𝐓𝐡𝐞 𝐆𝐚𝐫𝐝𝐞𝐧𝐞𝐫 </th>
+  </tr>
+  <tr>
+    <th>  <img src="">  </th>
+    <th>  <img src="">  </th>
+    <th>  <img src="">  </th>
+  </tr>
+</table>
+    <table>
+  <tr>
+    <th colspan="3"> 𝐓𝐡𝐞 𝐓𝐚𝐢𝐥𝐨𝐫 </th>
+  </tr>
+  <tr>
+    <th>  <img src="">  </th>
+    <th>  <img src="">  </th>
+    <th>  <img src="">  </th>
+  </tr>
+</table>
+    <table>
+  <tr>
+    <th colspan="3"> 𝐓𝐡𝐞 𝐂𝐨𝐮𝐫𝐭 𝐏𝐡𝐲𝐬𝐢𝐜𝐢𝐚𝐧 </th>
+  </tr>
+  <tr>
+    <th>  <img src="">  </th>
+    <th>  <img src="">  </th>
+    <th>  <img src="">  </th>
+  </tr>
+</table>
+    <table>
+  <tr>
+    <th colspan="3"> 𝐓𝐡𝐞 𝐃𝐚𝐧𝐜𝐞𝐫 </th>
+  </tr>
+  <tr>
+    <th>  <img src="">  </th>
+    <th>  <img src="">  </th>
+    <th>  <img src="">  </th>
+  </tr>
+</table>
+</details>
