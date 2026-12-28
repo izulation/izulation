@@ -112,7 +112,7 @@
 </table>
     <table>
   <tr>
-    <th colspan="3"> 𝐓𝐡𝐞 𝐒𝐡𝐞𝐩𝐡𝐞𝐫𝐝 </th>
+    <th colspan="3"> 𝐓𝐡𝐞 𝐏𝐫𝐢𝐧𝐜𝐞𝐬𝐬 𝐚𝐧𝐝 𝐇𝐞𝐫 𝐂𝐚𝐩𝐭𝐚𝐢𝐧 </th>
   </tr>
   <tr>
     <th>  <img src="shepherd 1_20261228154448.png">  </th>
