@@ -88,7 +88,7 @@
   </tr>
   <tr>
     <th>  <img src="princess 1_20261228172537.png">  </th>
-    <th>  <img src="princess 2_20261228172452.png">  </th>
+    <th>  <img src="princess 3_20261228182859.png">  </th>
     <th>  <img src="princess 3_20261228172650.png">  </th>
   </tr>
 </table>
