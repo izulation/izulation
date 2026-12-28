@@ -84,6 +84,16 @@
 </table>
     <table>
   <tr>
+    <th colspan="3"> 𝐓𝐡𝐞 𝐏𝐫𝐢𝐧𝐜𝐞𝐬𝐬 𝐚𝐧𝐝 𝐇𝐞𝐫 𝐂𝐚𝐩𝐭𝐚𝐢𝐧 </th>
+  </tr>
+  <tr>
+    <th>  <img src="princess 1_20261228172537.png">  </th>
+    <th>  <img src="princess 2_20261228172452.png">  </th>
+    <th>  <img src="princess 3_20261228172650.png">  </th>
+  </tr>
+</table>
+    <table>
+  <tr>
     <th colspan="3"> 𝐓𝐡𝐞 𝐊𝐧𝐢𝐠𝐡𝐭 </th>
   </tr>
  <tr>
@@ -108,16 +118,6 @@
     <th>  <img src="duchess 1.png">  </th>
     <th>  <img src="duchess 2.png">  </th>
     <th>  <img src="duchess 3_20261228153608.png">  </th>
-  </tr>
-</table>
-    <table>
-  <tr>
-    <th colspan="3"> 𝐓𝐡𝐞 𝐏𝐫𝐢𝐧𝐜𝐞𝐬𝐬 𝐚𝐧𝐝 𝐇𝐞𝐫 𝐂𝐚𝐩𝐭𝐚𝐢𝐧 </th>
-  </tr>
-  <tr>
-    <th>  <img src="shepherd 1_20261228154448.png">  </th>
-    <th>  <img src="shepherd 2_20261228154811.png">  </th>
-    <th>  <img src="shepherd 3_20261228155149.png">  </th>
   </tr>
 </table>
     <table>
