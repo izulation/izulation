@@ -1,11 +1,48 @@
+<img src="Untitled39_20261227181254_edit_867401280186241.png"> 
 <p align="center"> <img alt="Hits" src="https://hits.sh/github.com/izulation.svg?label=%CB%9A%CB%96%F0%93%8D%A2%D6%B4%E0%BB%8B%F0%9F%90%87%CB%9A&color=64bcbc"/> </p>
 
-<p align="center">꒷︶꒷꒥꒷︶˚.꒷꒥꒷︶꒷꒷︶꒷꒥꒷︶˚.꒷꒥꒷︶꒷</p>
-<p align="center">𝐢𝐳𝐮 / 𝐯𝐢𝐞 ,, 𝐮𝐬𝐮𝐚𝐥𝐥𝐲 𝐰𝐨𝐧𝐭 𝐢𝐧𝐭 𝐟𝐢𝐫𝐬𝐭, 𝐬𝐨𝐫𝐫𝐲 !</p>
-<p align="center">𝐜 + 𝐡 ,, 𝐰𝟐𝐢 𝐛𝐞𝐜𝐚𝐮𝐬𝐞 𝐢𝐦 𝐨𝐟𝐟𝐭𝐚𝐛 𝐬𝐨𝐦𝐞𝐭𝐢𝐦𝐞𝐬 ,, 𝐢 𝐥𝐢𝐤𝐞 𝐜𝐮𝐝𝐝𝐥𝐞𝐬 ! ,, 𝐬𝐞𝐦𝐢 𝐚𝐜𝐭𝐢𝐯𝐞 𝐛𝐜𝐬 𝐨𝐟 𝐬𝐜𝐡𝐨𝐨𝐥</p>
-<p align="center"><a href="https://izulation.atabook.org/">𝐚𝐭𝐚</a> ✧ <a href="https://izulationn.straw.page">𝐬𝐭𝐫𝐚𝐰</a> ✧ <a href="https://pronouns.cc/@izulation">𝐩𝐫𝐧𝐬.𝐜𝐜</a> ✧ <a href="https://colormytree.me/2026/01M8RTPC5XRA3ARGZGTT56VCTD">𝐭𝐫𝐞𝐞</a></p>
-<p align="center">꒷︶꒷꒥꒷︶˚.꒷꒥꒷︶꒷꒷︶꒷꒥꒷︶˚.꒷꒥꒷︶꒷</p>
-<p align="center">
-  <img width="800" height="800" src="f96d3d7e478accb67e1f82a38dbe2be5.gif">
-</p>
+<p align="center">──୨ 𝐕𝐢𝐜𝐞 𝐂𝐚𝐩𝐭𝐚𝐢𝐧 𝐨𝐟 𝐭𝐡𝐞 𝐅𝐢𝐟𝐭𝐡 𝐂𝐨𝐦𝐩𝐚𝐧𝐲 ৎ──</p>
 
+<table>
+<tr>
+<td width="50%" align="center" valign="center">
+<img src="Untitled41_20261227235328.png">
+</td>
+<td width="50%">
+<p align="center">⋆⁺₊⋆ ━━━━⊱༒︎ • ༒︎⊰━━━━ ⋆⁺₊⋆</p>
+<h3 align="center">𝐖𝐡𝐨 𝐚𝐦 𝐈?</h3>
+<p align="center">• 𝐈𝐳𝐮</p>
+<p align="center">• 𝐒𝐡𝐞 / 𝐇𝐞𝐫</p>
+<p align="center"><a href="https://izulation.atabook.org/">𝐚𝐭𝐚</a> ✧ <a href="https://izulationn.straw.page">𝐬𝐭𝐫𝐚𝐰</a> ✧ <a href="https://pronouns.cc/@izulation">𝐩𝐫𝐧𝐬.𝐜𝐜</a> ✧ <a href="https://colormytree.me/2026/01M8RTPC5XRA3ARGZGTT56VCTD">𝐭𝐫𝐞𝐞</a></p>
+<p align="center">ᥫ᭡.ִֶָ𓂃</p>
+<p align="center">𝐊𝐮𝐫𝐨, 𝐂𝐡𝐢𝐢, 𝐌𝐢𝐤𝐲𝐢𝐢, 𝐇𝐚𝐫𝐮, 𝐈𝐫𝐞𝐧𝐞, 𝐓𝐚𝐫𝐨, 𝐌𝐢𝐤𝐨, 𝐊𝐞𝐯, 𝐈𝐫𝐞𝐧𝐞, 𝐀𝐨𝐤𝐢, 𝐌𝐞𝐢, 𝐑𝐚𝐢𝐧, 𝐍𝐞𝐫𝐨</p>
+<p align="center">⋆⁺₊⋆ ━━━━⊱༒︎ • ༒︎⊰━━━━ ⋆⁺₊⋆</p>
+</td>
+</tr>
+</table>
+
+<p align="center">· · ─ ·𖥸· ─ · ·</p>
+
+<details>
+  <summary align="center"></summary>
+  <p align="center">
+    $\textcolor{#4DB6AC}{\textsf{𝐅𝐮𝐫𝐭𝐡}}\textcolor{#80CBC4}{\textsf{𝐞𝐫 𝐏𝐚𝐫𝐭𝐢}}\textcolor{#B2DFDB}{\textsf{𝐜𝐮𝐥𝐚𝐫𝐬 𝐨𝐟 }}\textcolor{#E0F2F1}{\textsf{𝐌𝐲 𝐏𝐞𝐫𝐬𝐨𝐧}}$
+  
+  <br>
+  <p align="center">𝐈 𝐦𝐮𝐬𝐭 𝐛𝐞𝐠 𝐲𝐨𝐮𝐫 𝐩𝐚𝐫𝐝𝐨𝐧, 𝐚𝐬 𝐈 𝐚𝐦 𝐬𝐞𝐥𝐝𝐨𝐦 𝐢𝐧𝐜𝐥𝐢𝐧𝐞𝐝 𝐭𝐨 𝐢𝐧𝐢𝐭𝐢𝐚𝐭𝐞 𝐝𝐢𝐬𝐜𝐨𝐮𝐫𝐬𝐞; 𝐟𝐨𝐫𝐠𝐢𝐯𝐞 𝐭𝐡𝐞 𝐨𝐦𝐢𝐬𝐬𝐢𝐨𝐧.</p>
+  <p align="center">𝐜+𝐡 𝐚𝐫𝐞 𝐦𝐨𝐬𝐭 𝐰𝐚𝐫𝐦𝐥𝐲 𝐞𝐧𝐜𝐨𝐮𝐫𝐚𝐠𝐞𝐝 ,, 𝐰𝟐𝐢, 𝐚𝐬 𝐦𝐲 𝐚𝐭𝐭𝐞𝐧𝐭𝐢𝐨𝐧 𝐨𝐜𝐜𝐚𝐬𝐢𝐨𝐧𝐚𝐥𝐥𝐲 𝐰𝐚𝐧𝐝𝐞𝐫𝐬 ,, 𝐬𝐞𝐦𝐢-𝐚𝐜𝐭𝐢𝐯𝐞 𝐝𝐮𝐞 𝐭𝐨 𝐬𝐜𝐡𝐨𝐥𝐚𝐫𝐥𝐲 𝐝𝐮𝐭𝐢𝐞𝐬.</p>
+</details>
+
+<table>
+<tr>
+<td width="33%" align="center" valign="center">
+<img src="Untitled43_20261227232849.png">
+</td>
+<td width="33%" align="center" valign="center">
+<img src="Untitled43_20261227233117.png">
+</td>
+<td width="33%" align="center" valign="center">
+<img src="Untitled43_20261227233531.png">
+</td>
+</tr>
+</table>
