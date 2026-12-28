@@ -25,7 +25,8 @@
 
 <details>
   <summary align="center"></summary>
-    ### $\textcolor{#4DB6AC}{\textsf{𝐅𝐮𝐫𝐭𝐡}}\textcolor{#80CBC4}{\textsf{𝐞𝐫 𝐏𝐚𝐫𝐭𝐢}}\textcolor{#B2DFDB}{\textsf{𝐜𝐮𝐥𝐚𝐫𝐬 𝐨𝐟 }}\textcolor{#E0F2F1}{\textsf{𝐌𝐲 𝐏𝐞𝐫𝐬𝐨𝐧}}$
+
+### $\textcolor{#4DB6AC}{\textsf{𝐅𝐮𝐫𝐭𝐡}}\textcolor{#80CBC4}{\textsf{𝐞𝐫 𝐏𝐚𝐫𝐭𝐢}}\textcolor{#B2DFDB}{\textsf{𝐜𝐮𝐥𝐚𝐫𝐬 𝐨𝐟 }}\textcolor{#E0F2F1}{\textsf{𝐌𝐲 𝐏𝐞𝐫𝐬𝐨𝐧}}$
   
   <br>
   <p align="center">𝐈 𝐦𝐮𝐬𝐭 𝐛𝐞𝐠 𝐲𝐨𝐮𝐫 𝐩𝐚𝐫𝐝𝐨𝐧, 𝐚𝐬 𝐈 𝐚𝐦 𝐬𝐞𝐥𝐝𝐨𝐦 𝐢𝐧𝐜𝐥𝐢𝐧𝐞𝐝 𝐭𝐨 𝐢𝐧𝐢𝐭𝐢𝐚𝐭𝐞 𝐝𝐢𝐬𝐜𝐨𝐮𝐫𝐬𝐞; 𝐟𝐨𝐫𝐠𝐢𝐯𝐞 𝐭𝐡𝐞 𝐨𝐦𝐢𝐬𝐬𝐢𝐨𝐧.</p>
