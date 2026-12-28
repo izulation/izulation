@@ -48,7 +48,6 @@
 </tr>
 </table>
 
-
 <p align="center">─ ⊹ ⊱ ⊰ ⊹ ─</p>
 
 <details>
@@ -59,9 +58,9 @@
     <th colspan="3"> 𝐓𝐡𝐞 𝐊𝐢𝐧𝐠 </th>
   </tr>
   <tr>
-    <th>     </th>
-    <th>     </th>
-    <th>     </th>
+    <th>   <img src="king 1_20261228154021.png">   </th>
+    <th>   <img src="king 2_20261228154155.png">   </th>
+    <th>   <img src="king 3_20261228154300.png">   </th>
   </tr>
 </table>
 <p align="center">
@@ -79,9 +78,9 @@
     <th colspan="3"> 𝐓𝐡𝐞 𝐏𝐫𝐢𝐧𝐜𝐞 </th>
   </tr>
  <tr>
-    <th>   <img src="Untitled42_20261228115659.png">   </th>
-    <th>   <img src="Untitled42_20261228115617.png">   </th>
-    <th>   <img src="Untitled42_20261228115440.png">   </th>
+    <th>   <img src="prince 1_20261228162525.png">   </th>
+    <th>   <img src="prince 2_20261228162614.png">   </th>
+    <th>   <img src="prince 3_20261228162658.png">   </th>
 </table>
     <table>
   <tr>
@@ -106,9 +105,9 @@
     <th colspan="3"> 𝐓𝐡𝐞 𝐃𝐮𝐜𝐡𝐞𝐬𝐬 </th>
   </tr>
   <tr>
-    <th>  <img src="">  </th>
-    <th>  <img src="">  </th>
-    <th>  <img src="">  </th>
+    <th>  <img src="duchess 1.png">  </th>
+    <th>  <img src="duchess 2.png">  </th>
+    <th>  <img src="duchess 3_20261228153608.png">  </th>
   </tr>
 </table>
     <table>
@@ -116,9 +115,9 @@
     <th colspan="3"> 𝐓𝐡𝐞 𝐒𝐡𝐞𝐩𝐡𝐞𝐫𝐝 </th>
   </tr>
   <tr>
-    <th>  <img src="">  </th>
-    <th>  <img src="">  </th>
-    <th>  <img src="">  </th>
+    <th>  <img src="shepherd 1_20261228154448.png">  </th>
+    <th>  <img src="shepherd 2_20261228154811.png">  </th>
+    <th>  <img src="shepherd 3_20261228155149.png">  </th>
   </tr>
 </table>
     <table>
@@ -126,9 +125,9 @@
     <th colspan="3"> 𝐓𝐡𝐞 𝐆𝐚𝐫𝐝𝐞𝐧𝐞𝐫 </th>
   </tr>
   <tr>
-    <th>  <img src="">  </th>
-    <th>  <img src="">  </th>
-    <th>  <img src="">  </th>
+    <th>  <img src="gardener 1_20261228160246.png">  </th>
+    <th>  <img src="gardener 2_20261228160450.png">  </th>
+    <th>  <img src="gardener 3_20261228160647.png">  </th>
   </tr>
 </table>
     <table>
@@ -136,9 +135,9 @@
     <th colspan="3"> 𝐓𝐡𝐞 𝐓𝐚𝐢𝐥𝐨𝐫 </th>
   </tr>
   <tr>
-    <th>  <img src="">  </th>
-    <th>  <img src="">  </th>
-    <th>  <img src="">  </th>
+    <th>  <img src="tailor 1_20261228160744.png">  </th>
+    <th>  <img src="tailor 2_20261228160922.png">  </th>
+    <th>  <img src="tailor 3_20261228161014.png">  </th>
   </tr>
 </table>
     <table>
@@ -146,9 +145,9 @@
     <th colspan="3"> 𝐓𝐡𝐞 𝐂𝐨𝐮𝐫𝐭 𝐏𝐡𝐲𝐬𝐢𝐜𝐢𝐚𝐧 </th>
   </tr>
   <tr>
-    <th>  <img src="">  </th>
-    <th>  <img src="">  </th>
-    <th>  <img src="">  </th>
+    <th>  <img src="physician 1_20261228161649.png">  </th>
+    <th>  <img src="physician 2_20261228161741.png">  </th>
+    <th>  <img src="physician 3_20261228161829.png">  </th>
   </tr>
 </table>
     <table>
@@ -156,9 +155,9 @@
     <th colspan="3"> 𝐓𝐡𝐞 𝐃𝐚𝐧𝐜𝐞𝐫 </th>
   </tr>
   <tr>
-    <th>  <img src="">  </th>
-    <th>  <img src="">  </th>
-    <th>  <img src="">  </th>
+    <th>  <img src="dancer 1_20261228161421.png">  </th>
+    <th>  <img src="dancer 2_20261228161507.png">  </th>
+    <th>  <img src="dancer 3_20261228161556.png">  </th>
   </tr>
 </table>
 </details>
