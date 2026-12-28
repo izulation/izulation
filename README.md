@@ -46,3 +46,38 @@
 </td>
 </tr>
 </table>
+
+<p align="center">─ ⊹ ⊱ ⊰ ⊹ ─</p>
+
+<details>
+  <summary align="center"> 𝐓𝐡𝐞 𝐂𝐨𝐮𝐫𝐭 & 𝐓𝐡𝐞𝐢𝐫 𝐃𝐞𝐯𝐨𝐭𝐢𝐨𝐧𝐬</summary>
+<table>
+<tr>
+<td width="33%" align="center" valign="center">
+<img src="Untitled43_20261227232849.png">
+</td>
+<td width="33%" align="center" valign="center">
+<p align="center">𝐓𝐡𝐞 𝐊𝐢𝐧𝐠</p>
+<img src="Untitled43_20261227233117.png">
+</td>
+<td width="33%" align="center" valign="center">
+<img src="Untitled43_20261227233531.png">
+</td>
+</tr>
+</table>
+<table>
+<tr>
+<td width="33%" align="center" valign="center">
+<img src="Untitled43_20261227232849.png">
+</td>
+<td width="33%" align="center" valign="center">
+<p align="center">𝐓𝐡𝐞 𝐏𝐨𝐞𝐭</p>
+<img src="Untitled43_20261227233117.png">
+</td>
+<td width="33%" align="center" valign="center">
+<img src="Untitled43_20261227233531.png">
+</td>
+</tr>
+</table>
+</details>
+
